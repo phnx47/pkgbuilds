@@ -64,10 +64,10 @@
       "url": "https://github.com/oxen-io/oxen-electron-gui-wallet/releases/tag/v1.8.4"
     },
     "proto": {
-      "version": "0.64.1",
-      "gitref": "refs/tags/v0.64.1",
-      "url": "https://github.com/moonrepo/proto/releases/tag/v0.64.1",
-      "creation_time": "2026-11-23T18:45:21Z"
+      "version": "0.64.2",
+      "gitref": "refs/tags/v0.64.2",
+      "url": "https://github.com/moonrepo/proto/releases/tag/v0.64.2",
+      "creation_time": "2026-12-02T20:28:55Z"
     },
     "proto-bin": {
       "version": "0.64.2",
