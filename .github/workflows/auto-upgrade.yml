@@ -46,6 +46,8 @@ jobs:
       - name: Prepare upgrade matrix
         id: prepare
         if: steps.nvcheck.outputs.nvcmp != ''
+        env:
+          AUTO_UPGRADE: ${{ vars.AUTO_UPGRADE }}
         run: |
           entries=()
           while IFS= read -r line || [[ -n "${line}" ]]; do
@@ -59,7 +61,7 @@ jobs:
             if [[ -n "${new}" && "${cur}" != "${new}" ]]; then
               entries+=("$(jq -cn --arg p "${pkg}" --arg d "${deps_str}" '{pkg: $p, deps: ($d | split(" ") | map(select(length > 0)))}')")
             fi
-          done < auto-upgrade.txt
+          done <<< "${AUTO_UPGRADE}"
           echo "pkgs=$(printf '%s\n' "${entries[@]}" | jq -cs .)" >> "$GITHUB_OUTPUT"
 
   upgrade:
