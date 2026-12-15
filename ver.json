@@ -36,10 +36,10 @@
       "creation_time": "2026-12-14T19:43:21Z"
     },
     "moon-bin": {
-      "version": "2.6.9",
-      "gitref": "refs/tags/v2.6.9",
-      "url": "https://github.com/moonrepo/moon/releases/tag/v2.6.9",
-      "creation_time": "2026-12-09T01:55:31Z"
+      "version": "2.6.10",
+      "gitref": "refs/tags/v2.6.10",
+      "url": "https://github.com/moonrepo/moon/releases/tag/v2.6.10",
+      "creation_time": "2026-12-14T19:43:21Z"
     },
     "nub": {
       "version": "0.11.4",
