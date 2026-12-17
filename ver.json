@@ -76,10 +76,10 @@
       "creation_time": "2026-12-11T19:11:42Z"
     },
     "renovate": {
-      "version": "45.39.1",
-      "gitref": "refs/tags/45.39.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.39.1",
-      "creation_time": "2026-12-16T14:51:23Z"
+      "version": "45.40.0",
+      "gitref": "refs/tags/45.40.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.40.0",
+      "creation_time": "2026-12-17T14:38:50Z"
     },
     "solidity-bin": {
       "version": "0.9.0",
