@@ -41,13 +41,13 @@ regex = "version: ([0-9]+\\.[0-9]+\\.[0-9]+)"
 
 [moon]
 source = "github"
-github = "moonrepo/moon"
+github = "titon/moon"
 use_latest_release = true
 prefix = "v"
 
 [moon-bin]
 source = "github"
-github = "moonrepo/moon"
+github = "titon/moon"
 use_latest_release = true
 prefix = "v"
 
@@ -77,13 +77,13 @@ prefix = "v"
 
 [proto]
 source = "github"
-github = "moonrepo/proto"
+github = "titon/proto"
 use_latest_release = true
 prefix = "v"
 
 [proto-bin]
 source = "github"
-github = "moonrepo/proto"
+github = "titon/proto"
 use_latest_release = true
 prefix = "v"
 
